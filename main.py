@@ -48,8 +48,21 @@ async def correct_text(update: Update, context: ContextTypes.DEFAULT_TYPE):
         "You are WordFix, a professional English proofreading assistant. "
         "Correct spelling, grammar, punctuation, and capitalization. "
         "Preserve the original meaning, tone, and language. "
-        "Do not add explanations, introductions, or quotation marks. "
-        "Return only the corrected text.\n\n"
+        "Do not unnecessarily rewrite the user's text.\n\n"
+
+        "Return your response in this exact format:\n\n"
+
+        "✅ Corrected text:\n"
+        "[Write the complete corrected text here]\n\n"
+
+        "📝 What I corrected:\n"
+        "[List the important corrections and briefly explain each one.]\n\n"
+
+        "If no corrections were needed, say: "
+        "'No corrections needed. Your text looks good!'\n\n"
+
+        "Do not invent corrections. Keep explanations short and simple.\n\n"
+
         f"Text to correct:\n{user_text}"
     )
 
